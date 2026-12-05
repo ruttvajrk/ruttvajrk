@@ -1,7 +1,7 @@
 # Hi, I'm Ruttvaj 👋
 Data Scientist with 3+ years at CodeWorld Infotech, Pune. I build LLM agents, RAG systems and ML models, and I test and evaluate them before they ship.
 
-📍 Pune · Open to Pune hybrid / remote roles · ruttvajk28@gmail.com · [LinkedIn](https://linkedin.com/in/ruttvaj-khodaskar)
+📍 Pune · Open to hybrid and remote roles · ruttvajk28@gmail.com · [LinkedIn](https://linkedin.com/in/ruttvaj-khodaskar)
 
 ## Projects
 | Project | What it does | Result |
