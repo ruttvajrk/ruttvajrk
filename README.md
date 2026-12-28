@@ -12,4 +12,4 @@ Data Scientist with 3+ years at CodeWorld Infotech, Pune. I build LLM agents, RA
 | [Wildlife Detection](https://github.com/ruttvajrk/yolo-object-detection) | YOLOv8 fine-tune, dataset leakage audit, ONNX API | mAP@50 0.968 (leakage-free) · 59 ms/image on CPU |
 
 ## Tools I use
-Python, SQL · scikit-learn, LightGBM, PyTorch · LangChain, LangGraph, Gemini, Groq · Pinecone, BM25 · FastAPI, Docker, GitHub Actions, MLflow · AWS, Azure
+Python, SQL · scikit-learn, LightGBM, PyTorch · LangChain, LangGraph, Gemini, Groq · Pinecone, BM25 · FastAPI, Docker, GitHub Actions, MLflow
