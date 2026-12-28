@@ -4,6 +4,8 @@ Data Scientist with 3+ years at CodeWorld Infotech, Pune. I build LLM agents, RA
 📍 Pune · Open to hybrid and remote roles · ruttvajk28@gmail.com · [LinkedIn](https://linkedin.com/in/ruttvaj-khodaskar)
 
 ## Projects
+
+The first three are **client projects**. Their public code is a separate version built on non-client data, and the results shown are from that version. Wildlife Detection is a personal project.
 | Project | What it does | Result |
 |---|---|---|
 | [Voice Appointment Agent](https://github.com/ruttvajrk/Appointment-agent) | Books doctor appointments by voice in English, Hindi, Telugu (Gemini function calling, FastAPI) | 21/21 eval scenarios · 0 bookings without confirmation · 2.7 s median · 78 tests |
